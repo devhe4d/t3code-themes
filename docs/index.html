@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T3 Code Themes · 17 light and dark palettes</title>
+<meta name="description" content="Preview and install 17 themes for T3 Code, from Catppuccin and Kanagawa to Apple Glass. Each includes light and dark modes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181920'/%3E%3Cpath d='M6 22V10h5v12' fill='%23cba6f7'/%3E%3Cpath d='M14 22V10h5v12' fill='%23f38ba8'/%3E%3Cpath d='M22 22V10h5v12' fill='%23fab387'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="gallery.js"></script>
+</head>
+<body>
+<header><div class="brand"><i></i>T3 Code Themes</div>
+<a href="https://github.com/devhe4d/t3code-themes">GitHub ↗</a>
+<button id="all" class="primary" disabled>Install all 17</button></header>
+<main>
+<section class="library">
+<div class="filters"><label><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="Find a theme" aria-label="Find a theme"></label></div>
+<nav id="list" aria-label="Theme picker">Loading themes…</nav>
+</section>
+<section class="detail" aria-label="Theme preview" hidden>
+<div class="heading"><h1></h1><div class="switch"><button id="light">Light</button><button id="dark">Dark</button></div></div>
+<div class="byline"><span id="flavor"></span><a id="source"></a></div>
+<iframe title="Illustrative T3 Code preview" sandbox=""></iframe>
+<div id="chips" aria-label="Palette values"></div>
+<div class="actions"><button id="one" class="primary">Install theme</button><a id="json" download>Download JSON ↓</a><a id="config">View config ↗</a></div>
+</section>
+</main>
+<footer><span>Independent themes by <a href="https://github.com/devhe4d">@devhe4d</a></span><a href="https://dotfyle.com/neovim/colorscheme/trending">Neovim picks via Dotfyle ↗</a></footer>
+<dialog aria-labelledby="title">
+<form method="dialog"><button aria-label="Close">×</button></form>
+<h2 id="title"></h2>
+<p>Includes light and dark modes for T3 Code desktop and web.</p>
+<section id="direct">
+<button id="choose" class="primary">Choose T3 folder and install</button>
+<p>Select <code>~/.t3/userdata/themes</code> or its <code>userdata</code> parent. On Mac, press ⌘⇧G in the picker to enter the path. Existing files are skipped.</p>
+</section>
+<output id="result" aria-live="polite"></output>
+<h3>Import in T3 Code</h3>
+<a class="download" download></a>
+<p id="how"></p>
+<details><summary>Install with Terminal · macOS / Linux</summary>
+<p>Run locally on the T3 host. Requires curl and unzip. Keeps existing files.</p>
+<pre id="cmd"></pre><button id="copy">Copy command</button>
+</details>
+</dialog>
+</body></html>

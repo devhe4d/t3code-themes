@@ -1,0 +1,119 @@
+[
+  {
+    "id": "catppuccin",
+    "source": "catppuccin/nvim",
+    "revision": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+    "modes": [
+      "Mocha",
+      "Latte"
+    ]
+  },
+  {
+    "id": "tokyo-night",
+    "source": "folke/tokyonight.nvim",
+    "revision": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "modes": [
+      "Night",
+      "Day"
+    ]
+  },
+  {
+    "id": "kanagawa",
+    "source": "rebelot/kanagawa.nvim",
+    "revision": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
+    "modes": [
+      "Wave",
+      "Lotus"
+    ]
+  },
+  {
+    "id": "rose-pine",
+    "source": "rose-pine/neovim",
+    "revision": "ff483051a47e27d84bdef47703538df1ed9f4a47",
+    "modes": [
+      "Main",
+      "Dawn"
+    ]
+  },
+  {
+    "id": "nightfox",
+    "source": "EdenEast/nightfox.nvim",
+    "revision": "4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a",
+    "modes": [
+      "Nightfox",
+      "Dayfox"
+    ]
+  },
+  {
+    "id": "one-dark",
+    "source": "navarasu/onedark.nvim",
+    "revision": "b011f0eb58f2ffb2d84dc10017e28f3adf6db5a3",
+    "modes": [
+      "Dark",
+      "Light"
+    ]
+  },
+  {
+    "id": "gruvbox-material",
+    "source": "sainnhe/gruvbox-material",
+    "revision": "831b471aa32642bbe0ee746bb972759176ef9383",
+    "modes": [
+      "Medium dark",
+      "Medium light"
+    ]
+  },
+  {
+    "id": "github",
+    "source": "projekt0n/github-nvim-theme",
+    "revision": "c106c9472154d6b2c74b74565616b877ae8ed31d",
+    "modes": [
+      "Dark Default",
+      "Light Default"
+    ]
+  },
+  {
+    "id": "everforest",
+    "source": "sainnhe/everforest",
+    "revision": "755cfac99d7390ca5c23de120a5145267e73f496",
+    "modes": [
+      "Medium dark",
+      "Medium light"
+    ]
+  },
+  {
+    "id": "cyberdream",
+    "source": "scottmckendry/cyberdream.nvim",
+    "revision": "70626af44ea8bca570851411f812a3fbda0855cd",
+    "modes": [
+      "Default",
+      "Light"
+    ]
+  },
+  {
+    "id": "ayu",
+    "source": "Shatur/neovim-ayu",
+    "revision": "e5a9f0fa2918d6b5f57c21b3ac014314ee5e41c8",
+    "modes": [
+      "Dark",
+      "Light"
+    ]
+  },
+  {
+    "id": "apple-glass"
+  },
+  {
+    "id": "carbon"
+  },
+  {
+    "id": "fired-clay"
+  },
+  {
+    "id": "lichen"
+  },
+  {
+    "id": "neon-plum"
+  },
+  {
+    "id": "tideline"
+  }
+]
