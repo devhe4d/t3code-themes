@@ -65,7 +65,7 @@ function show() {
   $('#chips').innerHTML = swatches.map(key =>
     `<span class="chip" title="${key}"><i style="background:${c[key]}"></i>${c[key]}</span>`).join('')
   $('iframe').srcdoc = `<!doctype html><html class="${mode}" lang="en"><style>
-    *{box-sizing:border-box}body{margin:0;background:${c.canvas};color:${c.text};font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex}
+    *{box-sizing:border-box}body{min-height:100vh;margin:0;background:${c.canvas};color:${c.text};font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex}
     aside{background:${c.sidebar};color:${c.sidebarForeground};width:26%;padding:20px 10px;border-right:1px solid ${c.sidebarBorder}}
     aside div{padding:9px;border-radius:8px;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .selected{background:${c.sidebarRowSelected}}small{display:block;color:${c.sidebarMutedForeground};font-size:11px}
@@ -97,7 +97,9 @@ function openInstall(one) {
   $('.download').href = one ? url(one.id) : 't3code-themes.zip'
   $('.download').textContent = one ? 'Download ' + one.name + ' JSON ↓' : 'Download ZIP ↓'
   $('#how').textContent = (one ? '' : 'Unzip the download. ') +
-    'In Settings → Appearance, open Add a theme and drop ' + (one ? 'the JSON file.' : 'all the JSON files together.')
+    'In Settings → Appearance, open Add a theme and drop ' + (one ? 'the JSON file or paste the copied JSON.' : 'all the JSON files together.')
+  $('#paste').hidden = !one
+  $('#paste').textContent = 'Copy JSON'
   $('#cmd').textContent = command(one)
   $('#copy').textContent = 'Copy command'
   $('#direct').hidden = !window.showDirectoryPicker
@@ -121,6 +123,12 @@ $('#choose').onclick = async () => {
     folder = undefined
     status.textContent += e.name === 'AbortError' ? 'Selection canceled.' : e.message + ' Try importing below.'
   } finally { button.disabled = false }
+}
+$('#paste').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(selection[0].raw)
+    $('#paste').textContent = 'Copied'
+  } catch { $('#paste').textContent = 'Clipboard unavailable' }
 }
 $('#copy').onclick = async () => {
   try {

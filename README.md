@@ -7,10 +7,10 @@
 ### Install one or all
 
 - **From the gallery** — Select a theme and choose **Install theme**, or choose **Install all 17**. In a supported desktop browser, select the T3 Code themes folder and allow writing. The gallery remembers the folder for the current page session. Existing filenames are skipped.
-- **From a file** — Download one JSON or unzip the collection. Open **Settings → Appearance → Add a theme** in T3 Code. Drop one or more JSON files into the import area. Use this method for updates or custom locations.
+- **From a file** — Download one JSON or unzip the collection. Open **Settings → Appearance → Add a theme** in T3 Code. Drop one or more JSON files into the import area. You can also copy a single theme as JSON and paste it into the dialog. Use the importer for updates or custom locations.
 - **From Terminal** — Open the install dialog and copy the macOS / Linux command. It fetches a ZIP with curl and uses unzip to extract only the chosen files. No downloaded script runs.
 
-The default local folder is `~/.t3/userdata/themes`. On macOS press **⌘⇧G** in the picker to enter the path. If the themes folder does not exist, select its `userdata` parent. For remote T3 environments, run the command on the host or use the in-app importer.
+The default local folder is `~/.t3/userdata/themes`. On macOS press **⌘⇧G** in the picker to enter the path. If the themes folder does not exist, select its `userdata` parent. T3’s [environment theme loader](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/environmentTheme.ts) reads up to 32 theme files. If you already have many themes, use the importer instead. For remote T3 environments, run the command on the host or use the in-app importer.
 
 Select a theme in Appearance after installation. To remove an imported theme use T3's theme controls. For folder installs, switch away first and remove only the JSON files you added. These themes do not change your sidebar layout or current selection when installed through the folder picker.
 
